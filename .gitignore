@@ -1,0 +1,26 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+build/
+dist/
+*.spec
+.tmp/
+
+# Private writing data (local only)
+lore/**
+!lore/.gitkeep
+!lore/README.md
+
+manuscript/**
+!manuscript/.gitkeep
+!manuscript/README.md
+
+manuscripts/**
+!manuscripts/.gitkeep
+!manuscripts/README.md
+
+# Local run outputs
+reports/**
+!reports/.gitkeep

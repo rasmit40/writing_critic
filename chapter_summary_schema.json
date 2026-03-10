@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "key_events",
+    "character_updates",
+    "continuity_flags"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "key_events": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "character_updates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "continuity_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
+
